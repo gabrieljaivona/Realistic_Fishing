@@ -1,0 +1,34 @@
+{
+  "creativetab.realistic_fishing_tab": "Realistic Fishing",
+
+  "item.realistic_fishing.copper_hook": "Copper Hook",
+  "item.realistic_fishing.iron_hook": "Iron Hook",
+  "item.realistic_fishing.gold_hook": "Gold Hook",
+  "item.realistic_fishing.diamond_hook": "Diamond Hook",
+  "item.realistic_fishing.netherite_hook": "Netherite Hook",
+
+  "item.realistic_fishing.salt": "Salt",
+
+  "item.realistic_fishing.tomato": "Tomato",
+  "item.realistic_fishing.tomato_crop": "Tomato Crop",
+  "item.realistic_fishing.tomato_seeds": "Tomato Seeds",
+  "item.realistic_fishing.pepper": "Pepper",
+  "item.realistic_fishing.pepper_seeds": "Pepper Seeds",
+  "block.realistic_fishing.pepper_crop": "Pepper Crop",
+
+  "item.realistic_fishing.cleaver": "Cleaver",
+  "item.realistic_fishing.knife": "Knife",
+
+
+  "item.realistic_fishing.pacu": "Pacu",
+  "item.realistic_fishing.piranha": "Piranha",
+  "item.realistic_fishing.cooked_piranha": "Cooked Piranha",
+  "item.realistic_fishing.raw_fish_fillet": "Raw Fish Fillet",
+  "item.realistic_fishing.cooked_fish_fillet": "Cooked Fish Fillet",
+
+  "block.realistic_fishing.salt_block": "Block of Salt",
+
+  "item.realistic_fishing.fishing_reel": "Fishing Reel"
+
+
+}

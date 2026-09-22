@@ -1,0 +1,31 @@
+{
+  "creativetab.realistic_fishing_tab": "Realistic Fishing",
+
+  "item.realistic_fishing.copper_hook": "Anzol de Cobre",
+  "item.realistic_fishing.iron_hook": "Anzol de Ferro",
+  "item.realistic_fishing.gold_hook": "Anzol de Ouro",
+  "item.realistic_fishing.diamond_hook": "Anzol de Diamante",
+  "item.realistic_fishing.netherite_hook": "Anzol de Netherita",
+
+  "item.realistic_fishing.salt": "Sal",
+  "item.realistic_fishing.cleaver": "Cutelo",
+  "item.realistic_fishing.knife": "Faca",
+  "item.realistic_fishing.fishing_reel": "Molinete",
+  "block.realistic_fishing.salt_block": "Bloco de Sal",
+
+  "item.realistic_fishing.raw_fish_fillet": "Filé de Peixe",
+  "item.realistic_fishing.cooked_fish_fillet": "Filé de Peixe Assado",
+  "item.realistic_fishing.pacu": "Pacu",
+  "item.realistic_fishing.piranha": "Piranha",
+  "item.realistic_fishing.cooked_piranha": "Piranha Assada",
+
+
+  "item.realistic_fishing.tomato": "Tomato",
+  "item.realistic_fishing.tomato_crop": "Tomato Crop",
+  "item.realistic_fishing.tomato_seeds": "Tomato Seeds",
+  "item.realistic_fishing.pepper": "Pepper",
+  "item.realistic_fishing.pepper_seeds": "Pepper Seeds",
+  "block.realistic_fishing.pepper_crop": "Pepper Crop"
+
+
+}
