@@ -11,6 +11,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import org.gabrieljaivona.realistic_fishing.block.ModBlocks;
 import org.gabrieljaivona.realistic_fishing.item.ModCreativeModTabs;
 import org.gabrieljaivona.realistic_fishing.item.ModItems;
 import org.slf4j.Logger;
@@ -28,6 +29,7 @@ public class Realistic_fishing {
         ModCreativeModTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
 
@@ -35,10 +37,7 @@ public class Realistic_fishing {
         modEventBus.addListener(this::addCreative);
     }
 
-    private void commonSetup(final FMLCommonSetupEvent event) {
-
-
-    }
+    private void commonSetup(final FMLCommonSetupEvent event) {LOGGER.info("Realistic Fishing carregado!");}
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
 

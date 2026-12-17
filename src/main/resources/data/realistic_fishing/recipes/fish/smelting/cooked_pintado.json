@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "realistic_fishing:pintado"
+  },
+  "result": "realistic_fishing:cooked_pintado",
+  "experience": 0.35,
+  "cookingtime": 200
+}

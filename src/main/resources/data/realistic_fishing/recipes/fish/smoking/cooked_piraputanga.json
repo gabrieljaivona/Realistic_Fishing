@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "realistic_fishing:piraputanga"
+  },
+  "result": "realistic_fishing:cooked_piraputanga",
+  "experience": 0.35,
+  "cookingtime": 100
+}

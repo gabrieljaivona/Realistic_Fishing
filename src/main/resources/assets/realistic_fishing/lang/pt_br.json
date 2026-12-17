@@ -11,21 +11,28 @@
   "item.realistic_fishing.cleaver": "Cutelo",
   "item.realistic_fishing.knife": "Faca",
   "item.realistic_fishing.fishing_reel": "Molinete",
+
   "block.realistic_fishing.salt_block": "Bloco de Sal",
 
-  "item.realistic_fishing.raw_fish_fillet": "Filé de Peixe",
-  "item.realistic_fishing.cooked_fish_fillet": "Filé de Peixe Assado",
+  "item.realistic_fishing.fish_fillet": "Filé de Peixe",
+  "item.realistic_fishing.fish_fillet_roast": "Filé de Peixe Assado",
   "item.realistic_fishing.pacu": "Pacu",
   "item.realistic_fishing.piranha": "Piranha",
   "item.realistic_fishing.cooked_piranha": "Piranha Assada",
 
 
-  "item.realistic_fishing.tomato": "Tomato",
+  "item.realistic_fishing.tomato": "Tomate",
   "item.realistic_fishing.tomato_crop": "Tomato Crop",
-  "item.realistic_fishing.tomato_seeds": "Tomato Seeds",
-  "item.realistic_fishing.pepper": "Pepper",
-  "item.realistic_fishing.pepper_seeds": "Pepper Seeds",
-  "block.realistic_fishing.pepper_crop": "Pepper Crop"
+  "item.realistic_fishing.tomato_seeds": "Semente de Tomate",
+  "item.realistic_fishing.pepper": "Pimenta",
+  "item.realistic_fishing.pepper_seeds": "Semente de Pimenta",
+  "block.realistic_fishing.pepper_crop": "Pepper Crop",
 
-
+  "item.realistic_fishing.cooked_pacu": "Pacu Assado",
+  "item.realistic_fishing.dourado": "Dourado",
+  "item.realistic_fishing.cooked_dourado": "Dourado Assado",
+  "item.realistic_fishing.piraputanga": "Piraputanga",
+  "item.realistic_fishing.cooked_piraputanga": "Piraputanga Assada",
+  "item.realistic_fishing.pintado": "Pintado",
+  "item.realistic_fishing.cooked_pintado": "Pintado Assado"
 }

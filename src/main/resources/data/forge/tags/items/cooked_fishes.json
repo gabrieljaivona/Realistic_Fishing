@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "realistic_fishing:cooked_pacu",
+    "realistic_fishing:cooked_dourado",
+    "realistic_fishing:cooked_piraputanga",
+    "realistic_fishing:cooked_pintado",
+    "realistic_fishing:cooked_piranha",
+    "realistic_fishing:fish_fillet_roast"
+  ]
+}

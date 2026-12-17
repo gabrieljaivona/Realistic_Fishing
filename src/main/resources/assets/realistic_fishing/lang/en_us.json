@@ -23,12 +23,18 @@
   "item.realistic_fishing.pacu": "Pacu",
   "item.realistic_fishing.piranha": "Piranha",
   "item.realistic_fishing.cooked_piranha": "Cooked Piranha",
-  "item.realistic_fishing.raw_fish_fillet": "Raw Fish Fillet",
-  "item.realistic_fishing.cooked_fish_fillet": "Cooked Fish Fillet",
+  "item.realistic_fishing.fish_fillet": "Raw Fish Fillet",
+  "item.realistic_fishing.fish_fillet_roast": "Cooked Fish Fillet",
 
   "block.realistic_fishing.salt_block": "Block of Salt",
 
-  "item.realistic_fishing.fishing_reel": "Fishing Reel"
+  "item.realistic_fishing.fishing_reel": "Fishing Reel",
 
-
+  "item.realistic_fishing.cooked_pacu": "Cooked Pacu",
+  "item.realistic_fishing.dourado": "Dourado",
+  "item.realistic_fishing.cooked_dourado": "Cooked Dourado",
+  "item.realistic_fishing.piraputanga": "Piraputanga",
+  "item.realistic_fishing.cooked_piraputanga": "Cooked Piraputanga",
+  "item.realistic_fishing.pintado": "Pintado",
+  "item.realistic_fishing.cooked_pintado": "Cooked Pintado"
 }

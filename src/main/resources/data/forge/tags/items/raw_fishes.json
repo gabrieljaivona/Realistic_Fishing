@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "realistic_fishing:pacu",
+    "realistic_fishing:dourado",
+    "realistic_fishing:piraputanga",
+    "realistic_fishing:pintado",
+    "realistic_fishing:piranha",
+    "realistic_fishing:fish_fillet"
+  ]
+}
